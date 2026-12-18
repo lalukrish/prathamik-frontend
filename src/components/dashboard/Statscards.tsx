@@ -57,10 +57,10 @@ export default function StatsCards({ stats }: Props) {
           key={card.label}
           className={`rounded-2xl p-5.5 ${card.bg}`}
         >
-          <p className={`text-xl font-extrabold ${card.color}`}>
+          <p className={`text-[22px] font-extrabold text-purple-950`}>
             {card.value}{card.suffix}
           </p>
-          <p className="mt-0.5 text-[13px] text-slate-500 leading-tight">{card.label}</p>
+          <p className="mt-0.5 text-[14px] text-slate-500 leading-tight">{card.label}</p>
         </div>
       ))}
     </div>

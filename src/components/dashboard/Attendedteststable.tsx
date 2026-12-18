@@ -41,7 +41,7 @@ export default function AttendedTestsTable({ tests }: Props) {
   }
 
   return (
-    <div className="rounded-2xl border border-slate-100 bg-white shadow-sm">
+    <div className="rounded-2xl border border-slate-200 bg-white">
       <div className="border-b border-slate-100 px-6 py-4">
         <h3 className="text-sm font-semibold text-slate-700">Attended Tests</h3>
         <p className="text-xs text-slate-400">Click a row to view full result</p>

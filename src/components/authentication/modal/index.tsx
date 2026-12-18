@@ -64,7 +64,7 @@ export default function Modal({
     >
       <div
         ref={panelRef}
-        className={`relative w-full ${maxWidthClassName} my-8 rounded-3xl bg-white p-6 shadow-2xl shadow-sky-100 ring-1 ring-slate-100 animate-[modalIn_0.2s_ease-out] sm:p-8`}
+        className={`relative w-full ${maxWidthClassName} my-8 rounded-3xl bg-white p-6 shadow-xl animate-[modalIn_0.2s_ease-out] sm:p-8`}
       >
         <button
           onClick={onClose}

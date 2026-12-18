@@ -32,12 +32,12 @@ function LiveTimer() {
       {units.map((u, i) => (
         <span key={i} className="flex items-center gap-2">
           <span className="flex flex-col items-center">
-            <span className="rounded-xl bg-white px-3 py-2 font-mono text-xl font-black tabular-nums text-slate-800 shadow-sm ring-1 ring-slate-200 sm:text-2xl">
+            <span className="rounded-xl bg-white px-2.5 py-2 font-mono text-lg sm:text-xl font-black tabular-nums text-slate-800  ring-1 ring-slate-200 ">
               {u.v}
             </span>
-            <span className="mt-0.5 text-[9px] font-bold tracking-widest text-slate-400">{u.l}</span>
+            <span className="mt-0.5 text-[9px] font-bold tracking-widest text-slate-200">{u.l}</span>
           </span>
-          {i < 2 && <span className="mb-4 text-lg font-black text-blue-500">:</span>}
+          {i < 2 && <span className="mb-4 text-md font-black text-gray-400">:</span>}
         </span>
       ))}
     </div>
@@ -54,7 +54,7 @@ export default function ExamQuestionCard() {
   const reset = () => setSelected(null);
 
   const getOptionStyle = (i: number) => {
-    if (selected === null) return "border-slate-100 text-slate-600 hover:border-slate-200";
+    if (selected === null) return "border-slate-200 text-slate-600 hover:border-slate-200";
     if (i === CORRECT_INDEX) return "border-emerald-400 bg-emerald-50 text-emerald-700";
     if (i === selected) return "border-red-400 bg-red-50 text-red-700";
     return "border-slate-100 text-slate-400";
@@ -68,9 +68,8 @@ export default function ExamQuestionCard() {
   };
 
   return (
-    <div className="relative w-full max-w-sm rounded-3xl bg-white p-5 shadow-2xl shadow-blue-100 ring-1 ring-slate-100">
-      <div className="mb-4 flex items-center justify-between rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-3">
-        <div>
+    <div className="relative w-full max-w-sm rounded-3xl bg-white p-5  ring-1 ring-slate-100 border border-gray-200">
+<div className="mb-4 flex items-center justify-between rounded-2xl bg-gradient-to-r from-emerald-500 to-blue-600 px-4 py-3">        <div>
           <p className="text-xs font-semibold text-white/70">UPSC Prelims Mock</p>
           <p className="text-sm font-bold text-white">Question 42 of 100</p>
         </div>
@@ -107,7 +106,7 @@ export default function ExamQuestionCard() {
       )}
 
       <div className="flex items-center justify-between">
-        <button onClick={reset} className="rounded-xl bg-slate-800 px-4 py-2 text-xs font-bold text-white">
+        <button onClick={reset} className="rounded-xl px-4 py-2 text-xs font-normal text-black">
           ↻ Try Again
         </button>
         <div className="flex gap-2">

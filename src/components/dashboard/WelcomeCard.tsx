@@ -40,23 +40,23 @@ export default function WelcomeCard({ stats, userName, upcomingTests }: Props) {
   const tests = upcomingTests?.length ? upcomingTests : FALLBACK_TESTS;
 
   return (
-    <div className="rounded-3xl border border-slate-100 bg-white p-6 shadow-sm">
+    <div className="rounded-3xl border border-slate-100 bg-white p-6">
       {/* Top row — greeting + CTA */}
       <div className="flex items-start justify-between gap-4">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-widest text-violet-500">
             Welcome back{userName ? `, ${userName}` : ""}
           </p>
-          <h2 className="mt-1 text-2xl font-light tracking-tight text-slate-900">
+          <h2 className="mt-1 text-2xl font-light tracking-tight text-[#1E2E4F]">
             Your exam prep dashboard
           </h2>
-          <p className="mt-1 text-md text-gray-500">
+          <p className="mt-1 text-[15px] text-gray-500">
             Track progress, resume paused tests, explore new mock sets.
           </p>
         </div>
         <button
           onClick={() => router.push("/tests")}
-          className="shrink-0 rounded-xl bg-violet-500 px-4 py-2 text-xs font-bold text-white hover:bg-violet-600"
+          className="shrink-0 rounded-xl bg-purple-950 px-4 py-2 text-xs font-light text-white hover:bg-violet-600"
         >
           Browse tests →
         </button>

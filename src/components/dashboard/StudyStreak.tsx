@@ -34,7 +34,7 @@ export default function StudyStreak({ streakDays, totalTimeSeconds }: Props) {
       </div>
 
       {/* Total time spent */}
-      <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+      <div className="rounded-2xl border border-slate-100 bg-white p-4 ">
         <p className="text-[11px] font-bold uppercase tracking-wide text-slate-400">
           Total time in exams
         </p>

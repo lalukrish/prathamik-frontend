@@ -31,7 +31,7 @@ export default function ExploreExams() {
     <section className="bg-white px-5 py-12 sm:py-16">
       <div className="mx-auto max-w-7xl">
         <div className="mb-6 flex items-center justify-between">
-          <h2 className="text-lg font-extrabold text-slate-900 sm:text-2xl">
+          <h2 className="text-lg font-extrabold text-slate-900 sm:text-3xl">
             Explore Upcoming &amp; Popular Exams
           </h2>
           <div className="hidden gap-2 sm:flex">

@@ -70,7 +70,7 @@ const TESTIMONIALS = [
   { name: "Priya Nair", exam: "Selected – IBPS PO 2024 · Score 89.4", avatar: "PN", color: "bg-cyan-400",
     text: "Subject-wise breakdown after every test helped me identify weak areas fast. Cleared in my second attempt after three months of practice here." },
   { name: "Rahul Menon", exam: "SSC CGL Cleared · Score 178/200", avatar: "RM", color: "bg-emerald-400",
-    text: "Timed mock tests with the real exam interface removed my anxiety completely. On exam day it felt like just another mock test on TestStudio." },
+    text: "Timed mock tests with the real exam interface removed my anxiety completely. On exam day it felt like just another mock test on Prathamik." },
   { name: "Sneha Patel", exam: "Kerala PSC Sub Inspector · Rank 12", avatar: "SP", color: "bg-teal-400",
     text: "GK and current affairs updated every month. The leaderboard kept me motivated and competitive throughout my preparation." },
 ];
@@ -91,7 +91,7 @@ const STATS = [
   { value: "94%", label: "Success Rate", color: "text-teal-500" },
 ];
 
-// Why TestStudio — corner-grid layout (distinct from the left-text + 2x2 stagger reference)
+// Why Prathamik — corner-grid layout (distinct from the left-text + 2x2 stagger reference)
 const WHY_US = [
   { icon: "🎯", title: "Built for Real Results", desc: "Every test mirrors the actual exam pattern, marking scheme, and difficulty curve.", corner: "top-left" },
   { icon: "⚡", title: "Instant Feedback", desc: "See your score, rank, and weak topics the moment you submit — no waiting.", corner: "top-right" },
@@ -100,11 +100,11 @@ const WHY_US = [
 ];
 
 const FAQS = [
-  { q: "Is TestStudio really free to start?", a: "Yes. You can take several full-length mock tests for free with no credit card required. Premium tests unlock deeper analytics and the complete question bank." },
-  { q: "Which exams does TestStudio cover?", a: "UPSC, SSC CGL, IBPS PO/Clerk, RRB NTPC, State PSCs including Kerala PSC and TNPSC, NEET, and 45+ other competitive exams across India." },
+  { q: "Is Prathamik really free to start?", a: "Yes. You can take several full-length mock tests for free with no credit card required. Premium tests unlock deeper analytics and the complete question bank." },
+  { q: "Which exams does Prathamik cover?", a: "UPSC, SSC CGL, IBPS PO/Clerk, RRB NTPC, State PSCs including Kerala PSC and TNPSC, NEET, and 45+ other competitive exams across India." },
   { q: "How closely do mock tests match the real exam?", a: "Every test replicates the actual interface, timer, question pattern, and negative marking scheme so exam day feels familiar." },
   { q: "Can I track my improvement over time?", a: "Yes. Your dashboard shows subject-wise accuracy trends, percentile history, and exactly which topics are costing you the most marks." },
-  { q: "Do I need to install an app?", a: "No installation needed. TestStudio works fully in your browser on mobile, tablet, or desktop, and you can resume a test where you left off." },
+  { q: "Do I need to install an app?", a: "No installation needed. Prathamik works fully in your browser on mobile, tablet, or desktop, and you can resume a test where you left off." },
 ];
 
 // ─── Live Timer ───────────────────────────────────────────────────────────────
@@ -218,9 +218,9 @@ function TestScrollCards() {
   );
 }
 
-// ─── Why TestStudio — centered heading + 4-corner card grid ──────────────────
+// ─── Why Prathamik — centered heading + 4-corner card grid ──────────────────
 
-function WhyTestStudioSection() {
+function WhyPrathamikSection() {
   return (
     <section id="why-us" className="relative overflow-hidden bg-white px-5 py-16 sm:py-24">
       {/* ambient corner glows, echo the corner-grid concept */}
@@ -230,7 +230,7 @@ function WhyTestStudioSection() {
       <div className="relative mx-auto max-w-6xl">
         {/* Centered heading */}
         <div className="mx-auto mb-14 max-w-xl text-center">
-          <p className="mb-2 text-xs font-bold uppercase tracking-widest text-sky-500">Why TestStudio</p>
+          <p className="mb-2 text-xs font-bold uppercase tracking-widest text-sky-500">Why Prathamik</p>
           <h2 className="mb-4 text-2xl font-light tracking-tight text-slate-900 sm:text-4xl">
             Preparation that actually
             <span className="block font-semibold text-slate-900">moves your score</span>
@@ -401,7 +401,7 @@ export default function LandingPage() {
             <Link href="/signin" className="hidden rounded-lg px-4 py-2 text-sm font-semibold text-slate-600 transition-colors hover:text-slate-900 sm:block">
               Login
             </Link>
-            <Link href="/register" className="rounded-xl bg-gradient-to-r from-sky-400 to-cyan-400 px-4 py-2 text-sm font-bold text-white shadow-sm transition-all hover:opacity-90">
+            <Link href="/register" className="rounded-xl bg-gradient-to-r bg-[#1E2E4F] px-4 py-2 text-sm font-bold text-white shadow-sm transition-all hover:opacity-90">
               Start Free
             </Link>
             <button className="ml-1 sm:hidden" onClick={() => setMenuOpen(!menuOpen)}>
@@ -432,7 +432,7 @@ export default function LandingPage() {
                 <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-sky-400" />
                 180,000+ students preparing right now
               </div>
-              <h1 className="mb-4 text-4xl font-light leading-tight tracking-tight text-slate-900 sm:text-5xl xl:text-6xl">
+              <h1 className="mb-4 text-4xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-5xl xl:text-6xl">
                 Crack any
                 <span className="block bg-gradient-to-r from-sky-400 via-cyan-400 to-emerald-400 bg-clip-text font-semibold text-transparent">
                   competitive exam
@@ -448,7 +448,7 @@ export default function LandingPage() {
                   Start Preparing Free →
                 </Link>
                 <a href="#tests"
-                  className="flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-7 py-3.5 text-sm font-semibold text-slate-700 transition-all hover:border-slate-300 hover:bg-slate-50">
+                  className="flex items-center justify-center gap-2 rounded-xl border border-gray-400! bg-white px-7 py-3.5 text-sm font-semibold text-slate-700 transition-all hover:border-slate-300 hover:bg-slate-50">
                   Browse Tests
                 </a>
               </div>
@@ -552,7 +552,7 @@ export default function LandingPage() {
       <section id="features" className="bg-white px-5 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
-            <p className="mb-1 text-xs font-bold uppercase tracking-widest text-cyan-400">Why TestStudio</p>
+            <p className="mb-1 text-xs font-bold uppercase tracking-widest text-cyan-400">Why Prathamik</p>
             <h2 className="text-2xl font-extrabold text-slate-900 sm:text-4xl">Built for serious aspirants</h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-slate-500">
               Not just a question bank — a complete preparation system designed around how toppers actually prepare.
@@ -572,8 +572,8 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ── Why TestStudio (centered heading + corner grid) ──────── */}
-      <WhyTestStudioSection />
+      {/* ── Why Prathamik (centered heading + corner grid) ──────── */}
+      <WhyPrathamikSection />
 
       {/* ── Toppers Leaderboard ───────────────────────────────────── */}
       <section id="toppers" className="bg-slate-50 px-5 py-16 sm:py-24">
@@ -649,7 +649,7 @@ export default function LandingPage() {
                 We built the platform we wished existed
               </h2>
               <p className="mb-4 text-sm leading-relaxed text-slate-500">
-                TestStudio started when a group of exam aspirants got frustrated with platforms that had outdated questions, no real analytics, and zero feedback on why they were losing marks.
+                Prathmik started when a group of exam aspirants got frustrated with platforms that had outdated questions, no real analytics, and zero feedback on why they were losing marks.
               </p>
               <p className="mb-6 text-sm leading-relaxed text-slate-500">
                 Today it covers every major competitive exam in India — UPSC, SSC, IBPS, RRB, State PSCs, NEET, and more. Every test mirrors the real exam with negative marking, subject scoring, and live leaderboards.
@@ -797,7 +797,7 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="border-t border-slate-100 pt-5 text-center text-xs text-slate-400">
-            © {new Date().getFullYear()} TestStudio. All rights reserved.
+            © {new Date().getFullYear()} Prathamik. All rights reserved.
           </div>
         </div>
       </footer>

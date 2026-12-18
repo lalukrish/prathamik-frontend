@@ -195,7 +195,7 @@ export default function SignInForm({
           <div className="flex justify-end">
             <button
               type="button"
-              className="text-sm font-medium text-sky-500 hover:text-sky-600"
+              className="text-sm font-medium text-purple-950 hover:text-purple-950"
               onClick={() => {
                 /* hook up to your forgot-password modal/page as needed */
               }}
@@ -218,7 +218,7 @@ export default function SignInForm({
               <button
                 type="button"
                 onClick={onSwitchToSignUp}
-                className="font-semibold text-sky-500 hover:text-sky-600"
+                className="font-semibold text-purple-950 hover:text-sky-600"
               >
                 Create Account
               </button>
